@@ -1,5 +1,5 @@
-# Bug reports
-If you ever encounter an issue while running our application, feel free to open up an issue at our dedicated (issue page)[https://github.com/enrique-AMT/CubeDemo-VR/issues].
+# Where to find our bug report page
+If you ever encounter an issue while running our application, feel free to open up an issue at our dedicated [issue page](https://github.com/enrique-AMT/CubeDemo-VR/issues).
 ***
 # How to report an issue or bug
 1. After entering our issue page, click on "New Issue". This will open up a new issue page.
